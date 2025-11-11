@@ -1,0 +1,7 @@
+{
+  "name": "Detector de Enfermedades de Plantas J.E.M.A.",
+  "description": "Una aplicación para detectar enfermedades en plantas de maíz y maní usando fotos, que proporciona diagnóstico y tratamiento. Incluye un chatbot de asistencia agronómica.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
